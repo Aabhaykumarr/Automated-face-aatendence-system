@@ -1,0 +1,9 @@
+opencv-python
+ultralytics
+deepface
+tensorflow
+tf-keras
+numpy
+pandas
+scikit-learn
+sqlite3
